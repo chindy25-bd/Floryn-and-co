@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Floryn & Co — buket bunga, gift, dan rangkaian handmade di Pekanbaru.">
+<title>Floryn & Co — Your Moment, Our Bloom</title>
+<style>
+:root{--green:#1d625b;--pink:#ed5aa2;--pale:#fff9ed;--ink:#243b36;--muted:#66736d;--line:#e7dfd0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--pale);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.container{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:#1d625bf2;color:white;box-shadow:0 3px 14px #173c3622}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-family:Georgia,serif;font-weight:bold;font-size:1.35rem;letter-spacing:.4px}.brand span{display:block;font: .62rem Arial;letter-spacing:2px;color:#ffd7e9}
+nav{display:flex;align-items:center;gap:26px;font-size:.92rem}nav a:hover{color:#ffd1e6}
+.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:999px;padding:12px 22px;background:var(--pink);color:white;font-weight:700;cursor:pointer;transition:.2s}
+.nav-cta:hover,.btn:hover{transform:translateY(-2px);filter:brightness(.96)}
+.menu{display:none;background:none;border:0;color:white;font-size:1.6rem}
+.hero{min-height:520px;display:flex;align-items:center;color:white;position:relative;isolation:isolate;background:#193f39 url('assets/hero-bg.jpeg') center/cover no-repeat}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#142d2be8 0%,#183a35b8 48%,#183a3540 100%);z-index:-1}
+.hero-content{padding:76px 0;max-width:570px}.eyebrow{color:#ffd5e8;text-transform:uppercase;letter-spacing:3px;font-size:.78rem;font-weight:bold}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;line-height:1.15}h1{font-size:clamp(2.7rem,6vw,5.2rem);margin:14px 0}h1 em{color:#ffb8d7;font-style:normal}.hero p{font-size:1.08rem;max-width:430px;color:#f7e9ef}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn.outline{background:transparent;border:1px solid #fff;color:white}
+.marquee{overflow:hidden;white-space:nowrap;background:#f9e8ef;color:#a34170;padding:12px 0;font:italic 1rem Georgia;letter-spacing:1px}
+.marquee span{display:inline-block;min-width:100%;animation:slide 28s linear infinite}@keyframes slide{to{transform:translateX(-100%)}}
+section{padding:76px 0}.section-head{text-align:center;margin-bottom:34px}.section-head h2{font-size:clamp(2rem,4vw,3rem);margin:0 0 8px}.section-head p{color:var(--muted);margin:0}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.category{background:white;border:1px solid var(--line);border-radius:16px;overflow:hidden;text-align:center;box-shadow:0 7px 22px #32251a0b;transition:.25s}
+.category:hover,.product:hover{transform:translateY(-5px);box-shadow:0 12px 28px #32251a18}
+.category img{width:100%;height:210px;object-fit:cover;display:block}.category h3{margin:0;padding:13px 8px;background:#f9e5ef;color:#75435b;font-size:1.08rem}
+.features{background:var(--pink);color:white;padding:30px 0}.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.feature{display:flex;align-items:center;gap:13px}.feature-icon{width:48px;height:48px;border:2px solid #fff9;border-radius:50%;display:grid;place-items:center;font-size:1.35rem;flex:none}
+.feature h3{font:700 1rem Arial;margin:0 0 4px}.feature p{font-size:.82rem;margin:0;color:#fff0f6}
+.testimonials{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.quote{background:#fbe4ef;border:1px solid #f1c5d8;border-radius:18px;padding:24px;box-shadow:0 6px 18px #5331470b}
+.person{display:flex;align-items:center;gap:12px;margin-bottom:14px}.avatar{width:42px;height:42px;border-radius:50%;background:#d94e91;color:white;display:grid;place-items:center;font-weight:bold}
+.person strong{display:block}.person small{color:var(--muted)}.stars{color:#e7a92b;letter-spacing:2px;margin-top:12px}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.product{background:white;border:1px solid var(--line);border-radius:16px;overflow:hidden;text-align:center;transition:.25s}
+.product img{width:100%;height:290px;object-fit:cover;display:block;background:#fff}
+.product-info{padding:18px}.product h3{font-size:1.45rem;margin:0 0 7px;color:#b54c7d}.product p{color:var(--muted);margin:0}
+.how{background:var(--green);color:white}.how .section-head p{color:#d9eee8}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step{position:relative;background:#fff;color:var(--ink);padding:26px;border-radius:18px;min-height:180px}.step-num{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#dff1e9;color:var(--green);font-weight:bold;margin-bottom:14px}.step h3{margin:0 0 8px}.step p{margin:0;color:var(--muted);font-size:.94rem}
+.faq-order{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.panel{background:#fffdf7;border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 7px 24px #32251a08}
+.panel h2{font-size:2rem;margin:0 0 20px}
+.faq-item{border-bottom:1px solid var(--line)}.faq-q{width:100%;border:0;background:none;text-align:left;padding:16px 0;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:12px;cursor:pointer}.faq-q span:last-child{color:var(--pink);font-size:1.25rem}.faq-a{display:none;color:var(--muted);padding:0 0 16px}.faq-item.open .faq-a{display:block}
+form label{display:block;font-weight:700;font-size:.88rem;margin:13px 0 6px}input,textarea{width:100%;border:1px solid #ddd6c9;border-radius:9px;padding:13px;font:inherit;background:white}input:focus,textarea:focus{outline:2px solid #f5b4d1;border-color:var(--pink)}textarea{min-height:90px;resize:vertical}form .btn{width:100%;margin-top:18px}
+.social{background:var(--pink);color:white;text-align:center;padding:34px 0}.social-links{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:16px}.social-links a{background:#fff;color:#a13d71;border-radius:999px;padding:10px 18px;font-weight:bold;font-size:.9rem}
+footer{background:var(--green);color:white;padding:48px 0 24px}.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:36px}.footer-grid h3{font-size:1.5rem;margin:0 0 12px}.footer-grid p,.footer-grid a{color:#dcebe7;font-size:.92rem}.footer-grid a{display:block;margin:7px 0}.copyright{border-top:1px solid #ffffff33;margin-top:30px;padding-top:18px;color:#c9dfd9;font-size:.82rem}
+@media(max-width:800px){nav{display:none;position:absolute;top:72px;left:0;right:0;background:var(--green);padding:20px 4%;flex-direction:column;align-items:flex-start;gap:16px}nav.show{display:flex}.menu{display:block}.nav-cta{display:none}.categories{grid-template-columns:repeat(2,1fr)}.feature-grid{grid-template-columns:repeat(2,1fr)}.faq-order{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.hero{min-height:500px;background-position:62% center}.hero-content{padding:66px 0}.hero p{font-size:1rem}.categories{gap:12px}.category img{height:150px}.feature-grid{grid-template-columns:1fr 1fr;gap:18px 12px}.feature{align-items:flex-start}.feature-icon{width:38px;height:38px;font-size:1rem}.feature h3{font-size:.88rem}.feature p{font-size:.75rem}.testimonials,.products,.steps{grid-template-columns:1fr}.product img{height:260px}section{padding:58px 0}.panel{padding:22px}.footer-grid{grid-template-columns:1fr}.social-links a{font-size:.8rem}}
+</style>
+</head>
+<body>
+<header><div class="container nav">
+  <a class="brand" href="#beranda">Floryn & Co <span>BOUQUET • GIFT • MORE</span></a>
+  <button class="menu" aria-label="Buka navigasi" onclick="document.querySelector('nav').classList.toggle('show')">☰</button>
+  <nav><a href="#beranda">Beranda</a><a href="#tentang">Tentang Kami</a><a href="#produk">Produk</a><a href="#kontak">Kontak</a></nav>
+  <a class="nav-cta" href="#pesan">Order Now ↗</a>
+</div></header>
+
+<main>
+<section class="hero" id="beranda"><div class="container"><div class="hero-content">
+  <div class="eyebrow">Bouquet • Gift • More</div>
+  <h1>Floryn <em>& Co</em></h1>
+  <p>Your Moment, Our Bloom. Hadirkan momen spesial dengan buket dan hadiah handmade yang dibuat penuh perhatian.</p>
+  <div class="actions"><a class="btn" href="#produk">Explore Our Collection</a><a class="btn outline" href="#pesan">Order Now</a></div>
+</div></div></section>
+<div class="marquee"><span>✿ Floryn & Co • Bouquet • Gift • More • Your Moment Our Bloom • Floryn & Co • Bouquet • Gift • More • Your Moment Our Bloom • ✿</span></div>
+
+<section id="produk"><div class="container">
+  <div class="section-head"><h2>Explore Our Collection</h2><p>Temukan hadiah yang pas untuk setiap momen.</p></div>
+  <div class="categories">
+    <a class="category" href="#pesan"><img src="assets/category-artificial.jpeg" alt="Artificial bouquet"><h3>Artificial Bouquet</h3></a>
+    <a class="category" href="#pesan"><img src="assets/category-vase.jpeg" alt="Vas bouquet"><h3>Vas Bouquet</h3></a>
+    <a class="category" href="#pesan"><img src="assets/category-money.jpeg" alt="Bouquet money"><h3>Bouquet Money</h3></a>
+    <a class="category" href="#pesan"><img src="assets/category-frame.jpeg" alt="Frame"><h3>Frame</h3></a>
+  </div>
+</div></section>
+
+<div class="features" id="tentang"><div class="container feature-grid">
+  <div class="feature"><div class="feature-icon">✿</div><div><h3>100% Handmade</h3><p>Dibuat dengan teliti dan penuh perhatian.</p></div></div>
+  <div class="feature"><div class="feature-icon">♡</div><div><h3>Desain Custom</h3><p>Dapat disesuaikan dengan preferensi pelanggan.</p></div></div>
+  <div class="feature"><div class="feature-icon">✧</div><div><h3>Kualitas Terbaik</h3><p>Mengutamakan kualitas pada setiap produk.</p></div></div>
+  <div class="feature"><div class="feature-icon">➜</div><div><h3>Jangkauan Nasional</h3><p>Melayani pengiriman ke berbagai wilayah Indonesia.</p></div></div>
+</div></div>
+
+<section><div class="container"><div class="section-head"><h2>Testimoni</h2><p>Apa kata mereka?</p></div>
+  <div class="testimonials">
+    <article class="quote"><div class="person"><div class="avatar">L</div><div><strong>Lisa</strong><small>Mahasiswa</small></div></div>“Buketnya cantik banget!! Pengirimannya juga cepat. Recommended!!”<div class="stars">★★★★★</div></article>
+    <article class="quote"><div class="person"><div class="avatar">J</div><div><strong>Jennie</strong><small>Mahasiswa</small></div></div>“Desainnya unik dan harganya terjangkau. Suka bangett!!!”<div class="stars">★★★★★</div></article>
+    <article class="quote"><div class="person"><div class="avatar">R</div><div><strong>Rose</strong><small>Mahasiswa</small></div></div>“Pelayanannya ramah dan hasilnya sesuai harapan. Thank you Floryn & Co!”<div class="stars">★★★★★</div></article>
+  </div>
+</div></section>
+
+<section style="padding-top:20px"><div class="container"><div class="section-head"><h2>Best Seller Bouquets</h2><p>Pilihan favorit untuk momen istimewa.</p></div>
+  <div class="products">
+    <article class="product"><img src="assets/best-amoura.jpeg" alt="Amoura bouquet"><div class="product-info"><h3>Amoura</h3><p>Lembut, manis, dan penuh pesona.</p></div></article>
+    <article class="product"><img src="assets/best-elouise.jpeg" alt="Elouise bouquet"><div class="product-info"><h3>Elouise</h3><p>Ceria dengan perpaduan warna yang memikat.</p></div></article>
+    <article class="product"><img src="assets/best-rosavelle.jpeg" alt="Rosavelle bouquet"><div class="product-info"><h3>Rosavelle</h3><p>Elegan dan romantis untuk hadiah istimewa.</p></div></article>
+  </div>
+</div></section>
+
+<section class="how"><div class="container"><div class="section-head"><h2>How to Order</h2><p>Pesan buket impianmu dengan mudah.</p></div>
+  <div class="steps">
+    <article class="step"><div class="step-num">1</div><h3>Pilih Produk</h3><p>Jelajahi katalog Floryn & Co dan pilih buket atau gift sesuai keinginan. Kamu juga bisa menentukan desain custom sesuai kebutuhan.</p></article>
+    <article class="step"><div class="step-num">2</div><h3>Hubungi Kami</h3><p>Hubungi Floryn & Co melalui WhatsApp untuk melakukan pemesanan. Sampaikan pilihan produk, detail pesanan, dan kebutuhan custom.</p></article>
+    <article class="step"><div class="step-num">3</div><h3>Konfirmasi & Bayar</h3><p>Konfirmasi detail pesanan dan lakukan pembayaran sesuai informasi yang diberikan. Pesanan diproses setelah pembayaran dikonfirmasi.</p></article>
+  </div>
+</div></section>
+
+<section id="kontak"><div class="container faq-order">
+  <div class="panel"><h2>FAQs</h2><p style="color:var(--muted);margin-top:-12px">Pertanyaan & Jawaban</p>
+    <div class="faq-item"><button class="faq-q"><span>Apakah Floryn & Co melayani pengiriman ke luar kota?</span><span>+</span></button><div class="faq-a">Ya, kami melayani pengiriman ke berbagai wilayah. Silakan hubungi kami untuk mengecek jangkauan dan estimasi pengiriman.</div></div>
+    <div class="faq-item"><button class="faq-q"><span>Apakah Floryn & Co memiliki toko fisik yang dapat dikunjungi?</span><span>+</span></button><div class="faq-a">Kami berlokasi di area Panam, Pekanbaru. Hubungi kami terlebih dahulu untuk informasi kunjungan.</div></div>
+    <div class="faq-item"><button class="faq-q"><span>Bagaimana cara melakukan pemesanan?</span><span>+</span></button><div class="faq-a">Pilih produk, isi formulir pemesanan di samping, lalu lanjutkan ke WhatsApp.</div></div>
+    <div class="faq-item"><button class="faq-q"><span>Apakah bisa memesan buket dengan desain sesuai keinginan?</span><span>+</span></button><div class="faq-a">Bisa. Ceritakan tema, warna, dan detail desain yang kamu inginkan melalui WhatsApp.</div></div>
+  </div>
+  <div class="panel" id="pesan"><h2>Order Now</h2><form id="orderForm">
+    <label for="nama">Nama</label><input id="nama" name="nama" placeholder="Nama kamu" required>
+    <label for="telepon">No. Telepon</label><input id="telepon" name="telepon" type="tel" placeholder="Nomor WhatsApp aktif" required>
+    <label for="pesanan">Pesanan</label><textarea id="pesanan" name="pesanan" placeholder="Contoh: Bouquet Tumbelina, warna pink, untuk ulang tahun..." required></textarea>
+    <button class="btn" type="submit">Lanjut ke WhatsApp ↗</button>
+  </form></div>
+</div></section>
+
+<div class="social"><div class="container"><strong>Temukan Kami di</strong><div class="social-links">
+  <a href="https://instagram.com/florynandco" target="_blank" rel="noopener">Instagram @florynandco</a>
+  <a href="https://tiktok.com/@florynco2" target="_blank" rel="noopener">TikTok @florynco2</a>
+  <a href="#kontak">Facebook Floryn Andco</a>
+</div></div></div>
+</main>
+
+<footer><div class="container"><div class="footer-grid">
+  <div><h3>Floryn & Co</h3><strong>• Bouquet • Gift • More</strong><p>Toko buket bunga Pekanbaru, menyediakan berbagai jenis produk dan setiap produknya dibuat manual. Homemade 100% berkualitas premium.</p></div>
+  <div><h3>Navigasi</h3><a href="#produk">Produk</a><a href="#produk">Best Seller</a><a href="#pesan">Cara Pesan</a><a href="#kontak">FAQs</a></div>
+  <div><h3>Kontak</h3><p>Jl. Bangau Sakti, Panam<br>+62 823 8008 7007<br>Mon - Sat | 10 am - 8 pm<br>📍 Pekanbaru</p></div>
+</div><div class="copyright">© <span id="year"></span> Floryn & Co. All rights reserved.</div></div></footer>
+<script>
+const WA_NUMBER = "6282380087007"; // Nomor WhatsApp sesuai desain PDF; ubah jika perlu.
+document.querySelectorAll(".faq-q").forEach(btn=>btn.addEventListener("click",()=>{
+  const item=btn.closest(".faq-item"); item.classList.toggle("open");
+  btn.querySelector("span:last-child").textContent=item.classList.contains("open")?"−":"+";
+}));
+document.getElementById("orderForm").addEventListener("submit",e=>{
+  e.preventDefault();
+  const nama=document.getElementById("nama").value.trim();
+  const telepon=document.getElementById("telepon").value.trim();
+  const pesanan=document.getElementById("pesanan").value.trim();
+  const message=`Halo Floryn & Co! Saya ingin melakukan pemesanan.%0A%0ANama: ${encodeURIComponent(nama)}%0ANo. Telepon: ${encodeURIComponent(telepon)}%0APesanan: ${encodeURIComponent(pesanan)}`;
+  window.open(`https://wa.me/${WA_NUMBER}?text=${message}`,"_blank","noopener");
+});
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body></html>
