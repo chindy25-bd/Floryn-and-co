@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Hubungi Floryn & Co untuk buket bunga dan hadiah handmade di Pekanbaru.">
+<title>Kontak | Floryn & Co</title>
+<style>
+:root{--green:#1d625b;--pink:#ed5aa2;--pale:#fff9ed;--ink:#243b36;--muted:#68756f;--line:#e9dfd2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--pale);color:var(--ink);font:16px/1.6 Arial,Helvetica,sans-serif}a{color:inherit;text-decoration:none}.container{width:min(1160px,92%);margin:auto}
+/* ================= HEADER / NAVBAR ================= */
+header{position:sticky;top:0;z-index:20;background:#1d625bf5;color:#fff;box-shadow:0 3px 14px #173c3622}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font:bold 1.35rem Georgia,serif}.brand small{display:block;font:.62rem Arial;letter-spacing:2px;color:#ffd7e9}nav{display:flex;align-items:center;gap:26px;font-size:.92rem}nav a:hover,nav a.active{color:#ffb8d7}.wa{background:var(--pink);color:#fff;padding:10px 18px;border-radius:99px;font-weight:bold;font-size:.92rem}.menu{display:none;border:0;background:none;color:white;font-size:1.6rem;cursor:pointer}
+/* ================= BODY: BANNER / HERO ================= */
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;line-height:1.2}.hero{min-height:440px;display:flex;align-items:center;color:white;position:relative;isolation:isolate;background:#234943 url('assets/about-hero.jpeg') center/cover no-repeat}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#163d38ed 0%,#173d38bf 55%,#173d3845 100%);z-index:-1}.hero-content{max-width:700px;padding:68px 0}.eyebrow{color:#ffd3e6;letter-spacing:3px;text-transform:uppercase;font-size:.78rem;font-weight:bold}.hero h1{font-size:clamp(2.5rem,5vw,4.2rem);margin:12px 0}.hero p{max-width:660px;color:#fff2f7;font-size:1rem}
+/* ================= BODY: LOKASI TOKO ================= */
+section{padding:62px 0}.section-title{font-size:clamp(1.8rem,3vw,2.5rem);margin:0 0 12px}.muted{color:var(--muted)}.store-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:24px}.store-photo{min-height:290px;border-radius:18px;background:linear-gradient(135deg,#e8c7d6,#397f76);display:grid;place-items:center;color:white;text-align:center;padding:24px;box-shadow:0 8px 24px #183f3820}.store-photo span{font-size:2.5rem;display:block}.store-photo p{margin:8px 0 0}.address{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;box-shadow:0 5px 18px #3a23300a}.address h3{font-size:1.35rem;margin:0 0 10px}.address p{margin:0 0 14px;color:var(--muted)}.map-link{display:inline-block;margin-top:8px;background:var(--green);color:white;padding:10px 17px;border-radius:99px;font-weight:bold;font-size:.9rem}
+/* ================= BODY: INFORMASI KONTAK ================= */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.contact-card{background:#397f76;color:white;padding:26px;border-radius:18px;box-shadow:0 8px 24px #183f3820}.contact-card h3{font-size:1.3rem;margin:0 0 12px}.contact-card p{margin:8px 0;color:#eff8f5}.contact-card a{color:white;text-decoration:underline;text-underline-offset:3px}.contact-section{padding-top:0}
+/* ================= SOCIAL MEDIA ================= */
+.social{background:var(--pink);color:white;text-align:center;padding:30px 0}.social-links{display:flex;justify-content:center;align-items:center;gap:28px;flex-wrap:wrap;margin-top:16px}.social-links a{display:flex;flex-direction:column;align-items:center;gap:7px;font-size:.82rem;color:white}.social-icon{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--pink);font-size:1.35rem;font-weight:bold}
+/* ================= FOOTER ================= */
+footer{background:var(--green);color:white;padding:42px 0 22px}.footer-grid{display:grid;grid-template-columns:1.2fr 1.4fr 1fr 1fr;gap:28px;align-items:start}footer h3{font-size:1.35rem;margin:0 0 10px;color:#fff0bc}footer p,footer a{color:#dcebe7;font-size:.9rem}footer p{margin:5px 0}footer a{display:block;margin:6px 0}.copyright{border-top:1px solid #ffffff33;margin-top:26px;padding-top:16px;font-size:.8rem;color:#c9dfd9}
+/* ================= RESPONSIVE ================= */
+@media(max-width:800px){nav{display:none;position:absolute;top:72px;left:0;right:0;background:var(--green);padding:20px 4%;flex-direction:column;align-items:flex-start;gap:16px}nav.show{display:flex}.menu{display:block}.wa{display:none}.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.hero{min-height:490px;background-position:58% center}.hero-content{padding:60px 0}section{padding:48px 0}.store-grid,.contact-grid,.footer-grid{grid-template-columns:1fr}.store-photo{min-height:220px}.social-links{gap:20px}.copyright{font-size:.76rem}}
+</style>
+</head>
+<body>
+<!-- ================= HEADER / NAVBAR ================= -->
+<header><div class="container nav"><a class="brand" href="index.html">Floryn & Co<small>BOUQUET • GIFT • MORE</small></a><button class="menu" aria-label="Buka navigasi" aria-expanded="false" onclick="toggleMenu(this)">☰</button><nav id="mainNav"><a href="index.html">Beranda</a><a href="tentang-kami.html">Tentang Kami</a><a href="produk.html">Produk</a><a class="active" href="kontak.html">Kontak</a></nav><a class="wa" href="https://wa.me/6282380087007" target="_blank" rel="noopener">WhatsApp ↗</a></div></header>
+<!-- ================= END HEADER ================= -->
+<!-- ================= BODY / MAIN CONTENT ================= -->
+<main>
+<!-- BODY 1: BANNER KONTAK -->
+<section class="hero"><div class="container"><div class="hero-content"><div class="eyebrow">Bouquet • Gift • More</div><h1>Hubungi Kami</h1><p>Kami senang menjadi bagian dari setiap momen indah dan berharga dalam hidupmu. Ceritakan buket atau hadiah yang kamu inginkan kepada tim Floryn & Co.</p></div></div></section>
+<!-- BODY 2: LOKASI TOKO -->
+<section><div class="container"><h2 class="section-title">Temui Kami di Toko</h2><p class="muted">Kunjungi toko kami atau lihat lokasi melalui Google Maps.</p><div class="store-grid"><div class="store-photo"><div><span>✿</span><strong>Floryn & Co</strong><p>Tambahkan foto tampak depan toko di sini</p></div></div><div class="address"><h3>Bienvendre Pekanbaru</h3><p>Jl. Bangau Sakti, Simpang Baru, Binawidya,<br>Kota Pekanbaru, Riau 28292</p><p>Silakan kunjungi kami untuk melihat pilihan buket dan hadiah secara langsung.</p><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Bienvendre%20Pekanbaru%20Jl.%20Bangau%20Sakti" target="_blank" rel="noopener">Lihat Google Maps ↗</a></div></div></div></section>
+<!-- BODY 3: INFORMASI KONTAK -->
+<section class="contact-section"><div class="container"><div class="contact-grid"><article class="contact-card"><h3>☎ Layanan Pelanggan</h3><p><a href="https://wa.me/6282380087007" target="_blank" rel="noopener">+62 823 8008 7007 (WhatsApp)</a></p><p><a href="https://wa.me/6281770704888" target="_blank" rel="noopener">+62 817 7070 4888 (WhatsApp)</a></p></article><article class="contact-card"><h3>◷ Jam Operasional</h3><p>Senin - Sabtu | 10.00 - 20.00 WIB (Toko)</p><p>Senin - Sabtu | 08.00 - 21.00 WIB (Admin)</p></article></div></div></section>
+</main>
+<!-- ================= END BODY ================= -->
+<!-- ================= SOCIAL MEDIA ================= -->
+<section class="social"><div class="container"><strong>Temukan Kami di</strong><div class="social-links"><a href="https://instagram.com/florynandco" target="_blank" rel="noopener"><span class="social-icon">◎</span>@florynandco</a><a href="https://tiktok.com/@florynco2" target="_blank" rel="noopener"><span class="social-icon">♪</span>@florynco2</a><a href="#"><span class="social-icon">f</span>Floryn Andco</a><a href="#"><span class="social-icon">▣</span>cincan_shop</a><a href="#"><span class="social-icon">♧</span>BienvendreofficialBV</a></div></div></section>
+<!-- ================= FOOTER ================= -->
+<footer><div class="container"><div class="footer-grid"><div><h2>Floryn & Co</h2><strong>• Bouquet • Gift • More</strong></div><div><h3>Tentang Floryn & Co</h3><p>Toko buket bunga Pekanbaru, menyediakan berbagai jenis produk dan setiap produknya dibuat manual. Homemade 100% berkualitas premium.</p></div><div><h3>Navigasi</h3><a href="index.html">Beranda</a><a href="tentang-kami.html">Tentang Kami</a><a href="produk.html">Produk</a><a href="kontak.html">Kontak</a></div><div><h3>Kontak</h3><p>Jl. Bangau Sakti, Panam</p><p>+62 823 8008 7007</p><p>Mon - Sat | 10 am - 8 pm</p><p>📍 Pekanbaru</p></div></div><div class="copyright">© <span id="year"></span> Floryn & Co. All rights reserved.</div></div></footer>
+<!-- ================= END FOOTER ================= -->
+<!-- ================= JAVASCRIPT ================= -->
+<script>function toggleMenu(button){const nav=document.getElementById('mainNav');const opened=nav.classList.toggle('show');button.setAttribute('aria-expanded',String(opened));}document.getElementById('year').textContent=new Date().getFullYear();</script>
+<!-- ================= END JAVASCRIPT ================= -->
+</body></html>
